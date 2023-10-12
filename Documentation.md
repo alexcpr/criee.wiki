@@ -60,7 +60,7 @@ Une fois le projet installé et en cours d'exécution, vous pouvez :
 - Interagir avec les fonctionnalités de l'application, telles que la recherche de lots, l'enchère sur des produits, la finalisation d'une transaction, etc.
 - Utiliser l'interface d'administration pour gérer les lots, les enchères, les utilisateurs et les transactions.
 
-## Auteurs
+## Auteur
 
 Ce projet a été développé par [Alexandre CIPOR](https://alexandrecipor.com/).
 
